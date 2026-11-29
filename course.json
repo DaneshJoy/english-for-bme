@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "english-for-bme",
+  "title": {
+    "fa": "انگلیسی برای مهندسی پزشکی",
+    "en": "English for Biomedical Engineering"
+  },
+  "summary": {
+    "fa": "خلاصه دوره — تکمیل شود",
+    "en": "Course summary — to be completed"
+  },
+  "centers": [
+    "shahed"
+  ],
+  "status": "draft",
+  "defaultLocale": "fa",
+  "lessons": []
+}
