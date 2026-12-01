@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "english-for-bme",
   "title": {
-    "fa": "انگلیسی برای مهندسی پزشکی",
+    "fa": "زبان تخصصی مهندسی پزشکی",
     "en": "English for Biomedical Engineering"
   },
   "summary": {
@@ -14,5 +14,9 @@
   ],
   "status": "published",
   "defaultLocale": "fa",
-  "lessons": []
+  "lessons": [],
+  "tags": [
+    "زبان تخصصی",
+    "مهندسی پزشکی"
+  ]
 }
