@@ -267,6 +267,19 @@ html[data-theme="dark"] .icon-sun { display: none; }
 }
 /*rtl:end:ignore*/
 
+/* Academic-writing unit: English example sentences (.en) read LTR and
+   left-aligned inside the RTL document, so their list markers move to the
+   left; nested Persian translation items keep their RTL markers and align. */
+/*rtl:begin:ignore*/
+.academic-writing .vp-doc li:has(.en) {
+  direction: ltr;
+}
+
+.academic-writing .vp-doc li:has(.en) li {
+  direction: rtl;
+}
+/*rtl:end:ignore*/
+
 /* Lessons use almost the full content area. The default theme always renders
    an empty aside, and its 688px column cap arrives with a scoped attribute
    selector, hence the repeated class on the has-aside rule. */
