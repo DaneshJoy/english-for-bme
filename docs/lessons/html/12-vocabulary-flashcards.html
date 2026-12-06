@@ -1,0 +1,39 @@
+<div class="l-lesson l-vocab-cards" data-lesson="12-vocabulary-flashcards">
+  <header class="hero">
+    <div class="eyebrow">درس ۱۲ · واژه‌یار دوره</div>
+    <h1>فلش‌کارت واژه‌های دوره</h1>
+    <p>یک واحد را انتخاب کن، روی کارت بزن تا معنی را ببینی و با کلیدهای جهت‌دار جلو یا عقب برو. ترجمهٔ فارسی را هر وقت خواستی خاموش کن.</p>
+  </header>
+  <section class="flash-wrap" aria-label="فلش‌کارت واژه‌ها">
+    <div class="unit-picker" id="fc-units" role="group" aria-label="انتخاب واحد"></div>
+    <div class="fc-toolbar">
+      <label class="fc-toggle" for="fc-show-fa">
+        <input type="checkbox" id="fc-show-fa" checked>
+        <span>نمایش ترجمهٔ فارسی</span>
+      </label>
+      <div class="fc-progress" id="fc-progress" aria-live="polite">کارت ۱ از ۱</div>
+    </div>
+    <div class="fc-stage">
+      <div class="fc-confetti" id="fc-confetti" aria-hidden="true"></div>
+      <button type="button" class="fc-card" id="fc-card" aria-pressed="false" aria-label="کارت واژه؛ برای دیدن معنی بزن">
+        <span class="fc-face fc-front">
+          <span class="fc-word" id="fc-word">—</span>
+          <span class="fc-form" id="fc-form"></span>
+        </span>
+        <span class="fc-face fc-back">
+          <span class="fc-def" id="fc-def"></span>
+          <span class="fc-fa" id="fc-fa-line" dir="rtl"></span>
+        </span>
+      </button>
+      <div class="fc-done is-hidden" id="fc-done" aria-live="polite">
+        <p>همهٔ کارت‌های این واحد را مرور کردی.</p>
+        <button type="button" class="fc-btn" id="fc-restart">شروع دوباره</button>
+      </div>
+    </div>
+    <div class="fc-controls">
+      <button type="button" class="fc-btn" id="fc-prev">قبلی</button>
+      <button type="button" class="fc-btn fc-main" id="fc-next">چرخاندن / بعدی</button>
+    </div>
+    <p class="fc-help">Space یا ←: بعدی · →: قبلی</p>
+  </section>
+</div>

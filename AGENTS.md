@@ -37,7 +37,13 @@ Base Path: `/courses/english-for-bme/` — مرکز: `shahed`
 
 ## وضعیت
 
-Scaffold. `course.json` با `status: "published"` و `lessons: []`. صفحهٔ فرود موقت (Stage 1a) در ریشهٔ مخزن است؛ محتوا، Build و Theme در Stage 1/2.
+Build فعال است: ۱۲ جلسه در `course.json` ثبت شده‌اند؛ ده واحد Markdown (LTR با `pageClass: en-lesson`)، یک واحد نگارش آکادمیک (RTL) و یک جلسهٔ HTML فلش‌کارت (`format: "html"`، `htmlMode: "fragment"`). `npm run check:html` و `npm run build` سبز هستند.
+
+## فلش‌کارت و دادهٔ واژگان
+
+- `scripts/build-vocab.mjs` جدول «New Vocabulary» جلسه‌های ۰۱ تا ۱۰ را می‌خواند و `src/lessons/12-vocabulary-flashcards.data.json` را می‌سازد؛ پیش از `dev`/`build` خودکار اجرا می‌شود. فایل‌های جداگانهٔ `vocabs/*.md` منبع نیستند.
+- Plugin `lesson-mount-wrapper` در `.vitepress/config.mts` فایل `<id>.data.json` مجاور اسکریپت جلسه را به‌صورت ثابت `VOCAB` تزریق می‌کند؛ جلسه هیچ `fetch` یا وابستگی شبکه‌ای ندارد.
+- Fragment در `docs/lessons/html/12-vocabulary-flashcards.html` و اسکریپت در `src/lessons/12-vocabulary-flashcards.js` است؛ CSS آن در `.vitepress/theme/styles/flashcards.css` و محدود به `.l-vocab-cards`.
 
 ## Prototype صفحه دوره
 

@@ -1,0 +1,886 @@
+{
+  "units": [
+    {
+      "id": "01-ecg-signals",
+      "title": {
+        "fa": "سیگنال‌های الکتروکاردیوگرافی (ECG)",
+        "en": "Electrocardiography (ECG) Signals"
+      },
+      "words": [
+        {
+          "word": "electrode",
+          "form": "n",
+          "definition": "a conductor that transfers electric current",
+          "fa": "الکترود"
+        },
+        {
+          "word": "waveform",
+          "form": "n",
+          "definition": "the shape of an electrical signal",
+          "fa": "شکل موج"
+        },
+        {
+          "word": "amplitude",
+          "form": "n",
+          "definition": "height of a wave; signal strength",
+          "fa": "دامنه"
+        },
+        {
+          "word": "lead",
+          "form": "n",
+          "definition": "electrode arrangement for measuring",
+          "fa": "لید (آرایش الکترودی)"
+        },
+        {
+          "word": "cardiac",
+          "form": "adj",
+          "definition": "related to the heart",
+          "fa": "قلبی"
+        },
+        {
+          "word": "depolarization",
+          "form": "n",
+          "definition": "electrical activation of heart muscle",
+          "fa": "دپولاریزاسیون"
+        },
+        {
+          "word": "repolarization",
+          "form": "n",
+          "definition": "recovery phase of cardiac muscle",
+          "fa": "رپولاریزاسیون"
+        },
+        {
+          "word": "artifact",
+          "form": "n",
+          "definition": "unwanted interference in a signal",
+          "fa": "آرتیفکت / نویز"
+        },
+        {
+          "word": "arrhythmia",
+          "form": "n",
+          "definition": "irregular heartbeat",
+          "fa": "آریتمی"
+        },
+        {
+          "word": "abnormality",
+          "form": "n",
+          "definition": "irregular or unusual condition",
+          "fa": "ناهنجاری"
+        },
+        {
+          "word": "diagnostic",
+          "form": "adj",
+          "definition": "used to identify a disease",
+          "fa": "تشخیصی"
+        },
+        {
+          "word": "acquisition",
+          "form": "n",
+          "definition": "process of collecting data",
+          "fa": "جمع‌آوری داده"
+        },
+        {
+          "word": "interpretation",
+          "form": "n",
+          "definition": "explanation of recorded data",
+          "fa": "تفسیر"
+        },
+        {
+          "word": "portable",
+          "form": "adj",
+          "definition": "easy to carry",
+          "fa": "قابل حمل"
+        },
+        {
+          "word": "monitoring",
+          "form": "n",
+          "definition": "continuous observation",
+          "fa": "پایش / نظارت"
+        },
+        {
+          "word": "correlation",
+          "form": "n",
+          "definition": "connection or relationship between things",
+          "fa": "همبستگی"
+        },
+        {
+          "word": "therapeutic",
+          "form": "adj",
+          "definition": "related to treatment of disease",
+          "fa": "درمانی"
+        }
+      ]
+    },
+    {
+      "id": "02-eeg-signals",
+      "title": {
+        "fa": "سیگنال‌های الکتروانسفالوگرافی (EEG)",
+        "en": "Electroencephalography (EEG) Signals"
+      },
+      "words": [
+        {
+          "word": "neuron",
+          "form": "n",
+          "definition": "nerve cell that transmits impulses",
+          "fa": "نورون / سلول عصبی"
+        },
+        {
+          "word": "cortex",
+          "form": "n",
+          "definition": "outer layer of the brain",
+          "fa": "قشر مغز"
+        },
+        {
+          "word": "brainwave",
+          "form": "n",
+          "definition": "rhythmic electrical activity of the brain",
+          "fa": "موج مغزی"
+        },
+        {
+          "word": "stimulus",
+          "form": "n",
+          "definition": "something that causes a response",
+          "fa": "محرک"
+        },
+        {
+          "word": "seizure",
+          "form": "n",
+          "definition": "sudden abnormal brain activity",
+          "fa": "تشنج"
+        },
+        {
+          "word": "signal processing",
+          "form": "n",
+          "definition": "techniques used to analyze signals",
+          "fa": "پردازش سیگنال"
+        },
+        {
+          "word": "synchronization",
+          "form": "n",
+          "definition": "coordination of processes in time",
+          "fa": "هم‌زمان‌سازی"
+        },
+        {
+          "word": "interface",
+          "form": "n",
+          "definition": "point where two systems interact",
+          "fa": "رابط"
+        },
+        {
+          "word": "cognitive",
+          "form": "adj",
+          "definition": "related to thinking and mental processes",
+          "fa": "شناختی"
+        },
+        {
+          "word": "sleep disorder",
+          "form": "n",
+          "definition": "abnormal condition affecting sleep",
+          "fa": "اختلال خواب"
+        },
+        {
+          "word": "rehabilitation",
+          "form": "n",
+          "definition": "restoring health or ability after illness",
+          "fa": "توان‌بخشی / بازتوانی"
+        }
+      ]
+    },
+    {
+      "id": "03-microcontrollers",
+      "title": {
+        "fa": "میکروکنترلرها در مهندسی پزشکی",
+        "en": "Microcontrollers in Biomedical Engineering"
+      },
+      "words": [
+        {
+          "word": "microcontroller",
+          "form": "n",
+          "definition": "a compact integrated circuit that controls a device",
+          "fa": "میکروکنترلر"
+        },
+        {
+          "word": "embedded system",
+          "form": "n",
+          "definition": "a computer system within a larger device",
+          "fa": "سیستم نهفته / تعبیه شده"
+        },
+        {
+          "word": "processor",
+          "form": "n",
+          "definition": "the component that executes program instructions",
+          "fa": "پردازنده"
+        },
+        {
+          "word": "sensor",
+          "form": "n",
+          "definition": "a device that detects or measures a physical property",
+          "fa": "حسگر"
+        },
+        {
+          "word": "actuator",
+          "form": "n",
+          "definition": "a device that converts electrical signals into motion",
+          "fa": "عملگر"
+        },
+        {
+          "word": "analog",
+          "form": "adj",
+          "definition": "relating to continuous electrical signals",
+          "fa": "آنالوگ"
+        },
+        {
+          "word": "digital",
+          "form": "adj",
+          "definition": "relating to discrete numerical signals",
+          "fa": "دیجیتال"
+        },
+        {
+          "word": "automation",
+          "form": "n",
+          "definition": "operation with minimal human control",
+          "fa": "خودکارسازی"
+        },
+        {
+          "word": "feedback",
+          "form": "n",
+          "definition": "information returned to control a process",
+          "fa": "بازخورد"
+        },
+        {
+          "word": "prototype",
+          "form": "n",
+          "definition": "an early model of a device",
+          "fa": "نمونه اولیه"
+        },
+        {
+          "word": "integration",
+          "form": "n",
+          "definition": "combining parts into a whole",
+          "fa": "یکپارچه‌سازی"
+        },
+        {
+          "word": "reliability",
+          "form": "n",
+          "definition": "ability to perform consistently and correctly",
+          "fa": "قابلیت اطمینان"
+        },
+        {
+          "word": "optimization",
+          "form": "n",
+          "definition": "making something as effective as possible",
+          "fa": "بهینه‌سازی"
+        }
+      ]
+    },
+    {
+      "id": "04-machine-learning-in-bme",
+      "title": {
+        "fa": "یادگیری ماشین در مهندسی پزشکی",
+        "en": "Machine Learning in Biomedical Engineering"
+      },
+      "words": [
+        {
+          "word": "dataset",
+          "form": "n",
+          "definition": "a collection of related data",
+          "fa": "مجموعه‌داده"
+        },
+        {
+          "word": "classification",
+          "form": "n",
+          "definition": "process of categorizing data",
+          "fa": "طبقه‌بندی"
+        },
+        {
+          "word": "regression",
+          "form": "n",
+          "definition": "predicting continuous values",
+          "fa": "رگرسیون"
+        },
+        {
+          "word": "segmentation",
+          "form": "n",
+          "definition": "dividing an image into meaningful parts",
+          "fa": "قطعه‌بندی / بخش‌بندی"
+        },
+        {
+          "word": "neural network",
+          "form": "n",
+          "definition": "a system of algorithms modeled after the human brain",
+          "fa": "شبکهٔ عصبی"
+        },
+        {
+          "word": "feature",
+          "form": "n",
+          "definition": "a measurable property or characteristic of data",
+          "fa": "ویژگی"
+        },
+        {
+          "word": "supervised",
+          "form": "adj",
+          "definition": "involving labeled training data",
+          "fa": "نظارت‌شده"
+        },
+        {
+          "word": "unsupervised",
+          "form": "adj",
+          "definition": "not involving labeled data",
+          "fa": "بدون‌نظارت"
+        },
+        {
+          "word": "training",
+          "form": "n",
+          "definition": "the process of teaching a model from data",
+          "fa": "آموزش"
+        },
+        {
+          "word": "validation",
+          "form": "n",
+          "definition": "checking how well a model performs",
+          "fa": "اعتبارسنجی"
+        },
+        {
+          "word": "interpretation",
+          "form": "n",
+          "definition": "explaining the meaning of results",
+          "fa": "تفسیر"
+        },
+        {
+          "word": "explainable",
+          "form": "adj",
+          "definition": "able to be understood or interpreted",
+          "fa": "قابل‌توضیح / قابل‌فهم"
+        }
+      ]
+    },
+    {
+      "id": "05-robotic-surgery",
+      "title": {
+        "fa": "جراحی رباتیک در مهندسی پزشکی",
+        "en": "Robotic Surgery in Biomedical Engineering"
+      },
+      "words": [
+        {
+          "word": "precision",
+          "form": "n",
+          "definition": "accuracy and exactness of movement",
+          "fa": "دقت"
+        },
+        {
+          "word": "manipulation",
+          "form": "n",
+          "definition": "skillful handling or control",
+          "fa": "دستکاری / کنترل ماهرانه"
+        },
+        {
+          "word": "minimally invasive",
+          "form": "adj",
+          "definition": "requiring small incisions or entry points",
+          "fa": "کم‌تهاجمی"
+        },
+        {
+          "word": "instrument",
+          "form": "n",
+          "definition": "tool or device used in surgery",
+          "fa": "ابزار / وسیلهٔ جراحی"
+        },
+        {
+          "word": "articulation",
+          "form": "n",
+          "definition": "movement or flexibility of joints",
+          "fa": "مفصل‌بندی / حرکت مفصلی"
+        },
+        {
+          "word": "incision",
+          "form": "n",
+          "definition": "surgical cut made in the body",
+          "fa": "برش جراحی"
+        },
+        {
+          "word": "anesthesia",
+          "form": "n",
+          "definition": "loss of sensation during surgery",
+          "fa": "بیهوشی / بی‌حسی"
+        },
+        {
+          "word": "autonomy",
+          "form": "n",
+          "definition": "ability to operate independently",
+          "fa": "خودمختاری"
+        },
+        {
+          "word": "haptic",
+          "form": "adj",
+          "definition": "related to the sense of touch",
+          "fa": "لمسی"
+        },
+        {
+          "word": "motion scaling",
+          "form": "n",
+          "definition": "mapping large hand motions to smaller robot movements",
+          "fa": "مقیاس‌گذاریِ حرکت"
+        },
+        {
+          "word": "teleoperation",
+          "form": "n",
+          "definition": "controlling a robot from a distance",
+          "fa": "کنترل از راه دور"
+        },
+        {
+          "word": "dexterity",
+          "form": "n",
+          "definition": "skill in precise movements",
+          "fa": "چابکی / مهارت حرکتی"
+        },
+        {
+          "word": "tremor reduction",
+          "form": "n",
+          "definition": "filtering out small unwanted hand vibrations",
+          "fa": "کاهش لرزش / حذف لرزش"
+        },
+        {
+          "word": "latency",
+          "form": "n",
+          "definition": "delay between command and system response",
+          "fa": "تأخیر"
+        },
+        {
+          "word": "cost-effectiveness",
+          "form": "n",
+          "definition": "efficiency in relation to cost",
+          "fa": "مقرون‌به‌صرفه بودن"
+        }
+      ]
+    },
+    {
+      "id": "06-medical-imaging",
+      "title": {
+        "fa": "سیستم‌های تصویربرداری پزشکی",
+        "en": "Medical Imaging Systems in Biomedical Engineering"
+      },
+      "words": [
+        {
+          "word": "imaging",
+          "form": "n",
+          "definition": "creating visual representations of internal body structures",
+          "fa": "تصویربرداری"
+        },
+        {
+          "word": "modality",
+          "form": "n",
+          "definition": "specific method or type of imaging",
+          "fa": "روش/نوع تصویربرداری"
+        },
+        {
+          "word": "tomography",
+          "form": "n",
+          "definition": "technique for imaging by sections",
+          "fa": "توموگرافی / برش‌نگاری"
+        },
+        {
+          "word": "attenuation",
+          "form": "n",
+          "definition": "reduction in signal or intensity",
+          "fa": "تضعیف"
+        },
+        {
+          "word": "detector",
+          "form": "n",
+          "definition": "device that senses radiation or signals",
+          "fa": "آشکارساز"
+        },
+        {
+          "word": "reconstruction",
+          "form": "n",
+          "definition": "creating images from raw data",
+          "fa": "بازسازی"
+        },
+        {
+          "word": "radiation",
+          "form": "n",
+          "definition": "energy transmitted as waves or particles",
+          "fa": "تابش"
+        },
+        {
+          "word": "ultrasound",
+          "form": "n",
+          "definition": "imaging using high-frequency sound waves",
+          "fa": "سونوگرافی / فراصوت"
+        },
+        {
+          "word": "radiograph",
+          "form": "n",
+          "definition": "process of producing images using X-rays",
+          "fa": "رادیوگرافی / تصویربرداری با اشعه ایکس"
+        },
+        {
+          "word": "computed tomography",
+          "form": "n",
+          "definition": "X-ray-based imaging technique (CT)",
+          "fa": "سی‌تی‌اسکن"
+        },
+        {
+          "word": "magnetic resonance",
+          "form": "n",
+          "definition": "phenomenon used in MRI imaging",
+          "fa": "تشدید مغناطیسی"
+        },
+        {
+          "word": "noninvasive",
+          "form": "adj",
+          "definition": "not involving entry into the body",
+          "fa": "غیرتهاجمی"
+        }
+      ]
+    },
+    {
+      "id": "07-neuroengineering-bci",
+      "title": {
+        "fa": "عصب‌مهندسی و واسط مغز-رایانه (BCI)",
+        "en": "Neuroengineering and Brain-Computer Interface (BCI)"
+      },
+      "words": [
+        {
+          "word": "neuroengineering",
+          "form": "n",
+          "definition": "applying engineering to the nervous system",
+          "fa": "مهندسی عصبی"
+        },
+        {
+          "word": "neuron",
+          "form": "n",
+          "definition": "nerve cell that transmits signals",
+          "fa": "نورون / سلول عصبی"
+        },
+        {
+          "word": "cortex",
+          "form": "n",
+          "definition": "outer layer of the brain",
+          "fa": "قشر مغز"
+        },
+        {
+          "word": "decoding",
+          "form": "n",
+          "definition": "interpreting or translating data",
+          "fa": "رمزگشایی"
+        },
+        {
+          "word": "prosthesis",
+          "form": "n",
+          "definition": "artificial device replacing a body part",
+          "fa": "پروتز"
+        },
+        {
+          "word": "neural signal",
+          "form": "n",
+          "definition": "electrical impulse from the nervous system",
+          "fa": "سیگنال عصبی"
+        },
+        {
+          "word": "implant",
+          "form": "n",
+          "definition": "device placed inside the body",
+          "fa": "ایمپلنت / کاشت"
+        },
+        {
+          "word": "motor control",
+          "form": "n",
+          "definition": "ability to direct muscle movement",
+          "fa": "کنترل حرکتی"
+        },
+        {
+          "word": "noninvasive",
+          "form": "adj",
+          "definition": "not involving surgery or entry into the body",
+          "fa": "غیرتهاجمی"
+        },
+        {
+          "word": "synchronization",
+          "form": "n",
+          "definition": "coordination between systems",
+          "fa": "همزمان‌سازی"
+        },
+        {
+          "word": "adaptive",
+          "form": "adj",
+          "definition": "able to adjust to changing conditions",
+          "fa": "تطبیقی"
+        },
+        {
+          "word": "restoration",
+          "form": "n",
+          "definition": "returning to normal function",
+          "fa": "بازیابی / بازگردانی"
+        }
+      ]
+    },
+    {
+      "id": "08-vr-ar-medicine",
+      "title": {
+        "fa": "واقعیت مجازی و افزوده در پزشکی",
+        "en": "Virtual and Augmented Reality in Medicine"
+      },
+      "words": [
+        {
+          "word": "virtual reality",
+          "form": "n",
+          "definition": "computer-generated simulation of real environments",
+          "fa": "واقعیت مجازی"
+        },
+        {
+          "word": "augmented reality",
+          "form": "n",
+          "definition": "overlaying digital information on the real world",
+          "fa": "واقعیت افزوده"
+        },
+        {
+          "word": "simulation",
+          "form": "n",
+          "definition": "imitation of a real process or system",
+          "fa": "شبیه‌سازی"
+        },
+        {
+          "word": "visualization",
+          "form": "n",
+          "definition": "process of forming images or models",
+          "fa": "تجسم / تصویرسازی"
+        },
+        {
+          "word": "immersion",
+          "form": "n",
+          "definition": "deep involvement in an artificial environment",
+          "fa": "غوطه‌وری / درگیری کامل"
+        },
+        {
+          "word": "gesture",
+          "form": "n",
+          "definition": "movement used as a control signal",
+          "fa": "ژست / حرکت دست"
+        },
+        {
+          "word": "tracking",
+          "form": "n",
+          "definition": "monitoring position or movement",
+          "fa": "ردیابی"
+        },
+        {
+          "word": "projection",
+          "form": "n",
+          "definition": "displaying images onto a surface",
+          "fa": "پروجکشن / نمایش تصویر"
+        },
+        {
+          "word": "interactive",
+          "form": "adj",
+          "definition": "allowing user participation or response",
+          "fa": "تعاملی"
+        },
+        {
+          "word": "overlay",
+          "form": "n",
+          "definition": "image displayed on top of another",
+          "fa": "لایه‌گذاری / اوورلی"
+        },
+        {
+          "word": "navigation",
+          "form": "n",
+          "definition": "controlling or guiding movement",
+          "fa": "ناوبری"
+        },
+        {
+          "word": "remote assistance",
+          "form": "n",
+          "definition": "helping someone through networked technology",
+          "fa": "کمک از راه دور"
+        }
+      ]
+    },
+    {
+      "id": "09-telemedicine",
+      "title": {
+        "fa": "پزشکی از راه دور و پایش از راه دور",
+        "en": "Telemedicine and Remote Monitoring Systems"
+      },
+      "words": [
+        {
+          "word": "telemedicine",
+          "form": "n",
+          "definition": "delivering healthcare remotely via technology",
+          "fa": "پزشکی از راه دور / تله‌مدیسین"
+        },
+        {
+          "word": "remote monitoring",
+          "form": "n",
+          "definition": "observing patient data from a distance",
+          "fa": "پایش از راه دور"
+        },
+        {
+          "word": "wearable",
+          "form": "adj",
+          "definition": "small electronic device worn on the body",
+          "fa": "پوشیدنی"
+        },
+        {
+          "word": "transmission",
+          "form": "n",
+          "definition": "sending information or signals",
+          "fa": "انتقال"
+        },
+        {
+          "word": "real-time",
+          "form": "adj",
+          "definition": "happening instantly as events occur",
+          "fa": "بلادرنگ / آنی"
+        },
+        {
+          "word": "consultation",
+          "form": "n",
+          "definition": "meeting or discussion with a medical professional",
+          "fa": "مشاوره"
+        },
+        {
+          "word": "bandwidth",
+          "form": "n",
+          "definition": "capacity of a network connection",
+          "fa": "پهنای‌باند"
+        },
+        {
+          "word": "cloud computing",
+          "form": "n",
+          "definition": "using internet-based servers for data storage",
+          "fa": "رایانش ابری"
+        },
+        {
+          "word": "data encryption",
+          "form": "n",
+          "definition": "securing data by converting it into code",
+          "fa": "رمزنگاری داده"
+        },
+        {
+          "word": "connectivity",
+          "form": "n",
+          "definition": "ability to link or communicate electronically",
+          "fa": "اتصال‌پذیری"
+        },
+        {
+          "word": "alert",
+          "form": "n",
+          "definition": "signal or warning message",
+          "fa": "هشدار"
+        },
+        {
+          "word": "privacy",
+          "form": "n",
+          "definition": "protection of personal information",
+          "fa": "حریم خصوصی"
+        },
+        {
+          "word": "device integration",
+          "form": "n",
+          "definition": "combining multiple devices into one system",
+          "fa": "یکپارچه‌سازی دستگاه‌ها"
+        },
+        {
+          "word": "transmission delay",
+          "form": "n",
+          "definition": "time lag in sending information",
+          "fa": "تأخیر انتقال"
+        },
+        {
+          "word": "healthcare accessibility",
+          "form": "n",
+          "definition": "ease of obtaining medical services",
+          "fa": "دسترسی‌پذیری خدمات سلامت"
+        },
+        {
+          "word": "vital signs",
+          "form": "n",
+          "definition": "measurements of essential body functions",
+          "fa": "علایم حیاتی"
+        }
+      ]
+    },
+    {
+      "id": "10-medical-nanotechnology",
+      "title": {
+        "fa": "نانوفناوری و نانوافزار پزشکی",
+        "en": "Medical Nanotechnology and Nanodevices"
+      },
+      "words": [
+        {
+          "word": "nanotechnology",
+          "form": "n",
+          "definition": "science of manipulating matter at the nanoscale",
+          "fa": "نانوفناوری"
+        },
+        {
+          "word": "nanoparticle",
+          "form": "n",
+          "definition": "ultra-small particle measured in nanometers",
+          "fa": "نانوذره"
+        },
+        {
+          "word": "nanocarrier",
+          "form": "n",
+          "definition": "nanoscale system for transporting drugs",
+          "fa": "نانوحامل"
+        },
+        {
+          "word": "targeted drug delivery",
+          "form": "n",
+          "definition": "directing drugs to specific tissues or cells",
+          "fa": "رسانش هدفمند دارو"
+        },
+        {
+          "word": "biocompatibility",
+          "form": "n",
+          "definition": "ability to coexist with living tissue without harm",
+          "fa": "زیست‌سازگاری"
+        },
+        {
+          "word": "biosensor",
+          "form": "n",
+          "definition": "device detecting biological signals",
+          "fa": "زیست‌حسگر"
+        },
+        {
+          "word": "quantum dot",
+          "form": "n",
+          "definition": "nanoscale semiconductor used for imaging",
+          "fa": "نقطهٔ کوانتومی"
+        },
+        {
+          "word": "surface modification",
+          "form": "n",
+          "definition": "altering the outer layer of a material",
+          "fa": "اصلاح سطحی"
+        },
+        {
+          "word": "encapsulation",
+          "form": "n",
+          "definition": "enclosing a substance within a protective shell",
+          "fa": "کپسوله‌سازی"
+        },
+        {
+          "word": "cytotoxicity",
+          "form": "n",
+          "definition": "toxicity to cells",
+          "fa": "سمیت سلولی"
+        },
+        {
+          "word": "nanorobot",
+          "form": "n",
+          "definition": "nanoscale robot used in medical applications",
+          "fa": "نانوروبات"
+        },
+        {
+          "word": "imaging contrast agent",
+          "form": "n",
+          "definition": "substance improving visibility in medical imaging",
+          "fa": "مادهٔ حاجب تصویربرداری"
+        }
+      ]
+    }
+  ]
+}

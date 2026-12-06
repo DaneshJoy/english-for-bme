@@ -6,17 +6,178 @@
     "en": "English for Biomedical Engineering"
   },
   "summary": {
-    "fa": "خلاصه دوره — تکمیل شود",
-    "en": "Course summary — to be completed"
+    "fa": "درس زبان تخصصی مهندسی پزشکی: ده واحد خواندن و واژگان تخصصی، نگارش آکادمیک و فلشکارت مرور واژه‌ها.",
+    "en": "English for BME: ten topical reading units with vocabulary, an academic writing unit, and a flashcard vocabulary trainer."
   },
   "centers": [
     "shahed"
   ],
   "status": "published",
   "defaultLocale": "fa",
-  "lessons": [],
+  "lessons": [
+    {
+      "id": "01-ecg-signals",
+      "title": {
+        "fa": "سیگنال‌های الکتروکاردیوگرافی (ECG)",
+        "en": "Electrocardiography (ECG) Signals"
+      },
+      "summary": {
+        "fa": "واژگان و خواندن متن دربارهٔ الکترود، شکل موج، آریتمی و پایش قلبی.",
+        "en": "Reading and vocabulary on ECG signals: electrodes, waveforms, arrhythmia, and cardiac monitoring."
+      },
+      "file": "lessons/01-ecg-signals.md",
+      "format": "markdown"
+    },
+    {
+      "id": "02-eeg-signals",
+      "title": {
+        "fa": "سیگنال‌های الکتروانسفالوگرافی (EEG)",
+        "en": "Electroencephalography (EEG) Signals"
+      },
+      "summary": {
+        "fa": "واژگان و خواندن متن دربارهٔ امواج مغزی، ثبت و تفسیر فعالیت عصبی.",
+        "en": "Reading and vocabulary on EEG: brain waves, recording, and interpreting neural activity."
+      },
+      "file": "lessons/02-eeg-signals.md",
+      "format": "markdown"
+    },
+    {
+      "id": "03-microcontrollers",
+      "title": {
+        "fa": "میکروکنترلرها در مهندسی پزشکی",
+        "en": "Microcontrollers in Biomedical Engineering"
+      },
+      "summary": {
+        "fa": "از حسگر و پردازنده تا دستگاه‌های پزشکی قابل حمل و پردازش درون‌دستگاهی.",
+        "en": "Microcontrollers in biomedical devices, from sensors and processors to portable medical systems."
+      },
+      "file": "lessons/03-microcontrollers.md",
+      "format": "markdown"
+    },
+    {
+      "id": "04-machine-learning-in-bme",
+      "title": {
+        "fa": "یادگیری ماشین در مهندسی پزشکی",
+        "en": "Machine Learning in Biomedical Engineering"
+      },
+      "summary": {
+        "fa": "داده، مدل، آموزش و کاربردهای تشخیصی یادگیری ماشین در پزشکی.",
+        "en": "Machine learning in biomedical engineering: data, models, training, and diagnostic applications."
+      },
+      "file": "lessons/04-machine-learning-in-bme.md",
+      "format": "markdown"
+    },
+    {
+      "id": "05-robotic-surgery",
+      "title": {
+        "fa": "جراحی رباتیک در مهندسی پزشکی",
+        "en": "Robotic Surgery in Biomedical Engineering"
+      },
+      "summary": {
+        "fa": "دقت، رویکرد کم‌تهاجمی، ابزارها و کنترل در جراحی رباتیک.",
+        "en": "Robotic surgery: precision, minimally invasive procedures, instruments, and control."
+      },
+      "file": "lessons/05-robotic-surgery.md",
+      "format": "markdown"
+    },
+    {
+      "id": "06-medical-imaging",
+      "title": {
+        "fa": "سیستم‌های تصویربرداری پزشکی",
+        "en": "Medical Imaging Systems in Biomedical Engineering"
+      },
+      "summary": {
+        "fa": "اصول سیستم‌های تصویربرداری، کیفیت تصویر و کاربردهای بالینی.",
+        "en": "Medical imaging systems: principles, image quality, and clinical applications."
+      },
+      "file": "lessons/06-medical-imaging.md",
+      "format": "markdown"
+    },
+    {
+      "id": "07-neuroengineering-bci",
+      "title": {
+        "fa": "عصب‌مهندسی و واسط مغز-رایانه (BCI)",
+        "en": "Neuroengineering and Brain-Computer Interface (BCI)"
+      },
+      "summary": {
+        "fa": "ثبت سیگنال عصبی و تعامل مغز با ماشین در واسط مغز-رایانه.",
+        "en": "Neuroengineering and brain-computer interfaces: neural signal recording and brain-machine interaction."
+      },
+      "file": "lessons/07-neuroengineering-bci.md",
+      "format": "markdown"
+    },
+    {
+      "id": "08-vr-ar-medicine",
+      "title": {
+        "fa": "واقعیت مجازی و افزوده در پزشکی",
+        "en": "Virtual and Augmented Reality in Medicine"
+      },
+      "summary": {
+        "fa": "آموزش، شبیه‌سازی و کمک به درمان با واقعیت مجازی و افزوده.",
+        "en": "Virtual and augmented reality in medicine: training, simulation, and treatment support."
+      },
+      "file": "lessons/08-vr-ar-medicine.md",
+      "format": "markdown"
+    },
+    {
+      "id": "09-telemedicine",
+      "title": {
+        "fa": "پزشکی از راه دور و پایش از راه دور",
+        "en": "Telemedicine and Remote Monitoring Systems"
+      },
+      "summary": {
+        "fa": "انتقال داده، ارتباط و مراقبت پیوسته در پزشکی از راه دور.",
+        "en": "Telemedicine and remote monitoring: data transmission, connectivity, and continuous care."
+      },
+      "file": "lessons/09-telemedicine.md",
+      "format": "markdown"
+    },
+    {
+      "id": "10-medical-nanotechnology",
+      "title": {
+        "fa": "نانوفناوری و نانوافزار پزشکی",
+        "en": "Medical Nanotechnology and Nanodevices"
+      },
+      "summary": {
+        "fa": "نانوافزارها، دارورسانی و تشخیص در مقیاس نانو.",
+        "en": "Medical nanotechnology: nanodevices, drug delivery, and nanoscale diagnostics."
+      },
+      "file": "lessons/10-medical-nanotechnology.md",
+      "format": "markdown"
+    },
+    {
+      "id": "11-academic-writing",
+      "group": "extra",
+      "title": {
+        "fa": "واژگان آکادمیک: محاوره در برابر مقاله",
+        "en": "Academic Writing: Colloquial vs. Academic Vocabulary"
+      },
+      "summary": {
+        "fa": "واژگان محاوره و معادل مقاله‌ای، جمله‌های نمونه و اشتباهات رایج نگارش.",
+        "en": "Colloquial vs. formal vocabulary, model sentences, and common academic writing mistakes."
+      },
+      "file": "lessons/11-academic-writing.md",
+      "format": "markdown"
+    },
+    {
+      "id": "12-vocabulary-flashcards",
+      "group": "extra",
+      "title": {
+        "fa": "فلش‌کارت واژه‌های دوره",
+        "en": "Course Vocabulary Flashcards"
+      },
+      "summary": {
+        "fa": "مرور واژه‌های ده واحد با فلش‌کارت؛ انتخاب واحد، چرخاندن کارت و نمایش ترجمهٔ فارسی.",
+        "en": "Review the vocabulary of all ten units with flashcards: pick a unit, flip cards, and toggle Persian."
+      },
+      "file": "lessons/12-vocabulary-flashcards.md",
+      "format": "html",
+      "htmlMode": "fragment"
+    }
+  ],
   "tags": [
     "زبان تخصصی",
-    "مهندسی پزشکی"
+    "مهندسی پزشکی",
+    "واژگان آکادمیک"
   ]
 }

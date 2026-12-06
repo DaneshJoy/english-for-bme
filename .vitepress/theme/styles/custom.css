@@ -1,0 +1,284 @@
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('../../../assets/fonts/Vazirmatn.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  --vp-font-family-base: 'Vazirmatn', system-ui, sans-serif;
+  --vp-font-family-mono: ui-monospace, 'Courier New', Consolas, monospace;
+  color-scheme: light;
+  --vp-c-bg: #fafefe;
+  --vp-c-bg-alt: #eef2f6;
+  --vp-c-bg-soft: #eef2f6;
+  --vp-c-bg-elv: #ffffff;
+  --vp-c-text-1: #1a1a2e;
+  --vp-c-text-2: #5a6a7a;
+  --vp-c-text-3: #5a6a7a;
+  --vp-c-divider: #d1d9e8;
+  --vp-c-border: #d1d9e8;
+  --vp-c-gutter: #d1d9e8;
+  --vp-c-neutral: #1a1a2e;
+  --vp-c-neutral-inverse: #fafefe;
+  --vp-c-brand-1: #2f6fe0;
+  --vp-c-brand-2: #2f6fe0;
+  --vp-c-brand-3: #2f6fe0;
+  --vp-c-brand-soft: rgba(47, 111, 224, .14);
+  --vp-c-default-1: #5a6a7a;
+  --vp-c-default-2: #6b7a89;
+  --vp-c-default-3: #8996a3;
+  --vp-c-default-soft: #eef2f6;
+  --vp-c-note-1: #2f6fe0;
+  --vp-c-note-soft: rgba(47, 111, 224, .12);
+  --vp-c-tip-1: #00a67e;
+  --vp-c-tip-soft: rgba(0, 166, 126, .12);
+  --vp-c-success-1: #00a67e;
+  --vp-c-success-soft: rgba(0, 166, 126, .12);
+  --vp-c-important-1: #d6336c;
+  --vp-c-important-soft: rgba(214, 51, 108, .12);
+  --vp-c-warning-1: #b7791f;
+  --vp-c-warning-soft: rgba(183, 121, 31, .12);
+  --vp-c-caution-1: #b7791f;
+  --vp-c-caution-soft: rgba(183, 121, 31, .12);
+  --vp-c-danger-1: #d93636;
+  --vp-c-danger-soft: rgba(217, 54, 54, .12);
+}
+
+html.dark {
+  color-scheme: dark;
+  --vp-c-bg: #202630;
+  --vp-c-bg-alt: #161b22;
+  --vp-c-bg-soft: #161b22;
+  --vp-c-bg-elv: #1c2333;
+  --vp-c-text-1: #e6edf3;
+  --vp-c-text-2: #8b949e;
+  --vp-c-text-3: #8b949e;
+  --vp-c-divider: #30363d;
+  --vp-c-border: #30363d;
+  --vp-c-gutter: #30363d;
+  --vp-c-neutral: #e6edf3;
+  --vp-c-neutral-inverse: #202630;
+  --vp-c-brand-1: #4f9cf9;
+  --vp-c-brand-2: #4f9cf9;
+  --vp-c-brand-3: #4f9cf9;
+  --vp-c-brand-soft: rgba(79, 156, 249, .16);
+  --vp-c-default-1: #8b949e;
+  --vp-c-default-2: #a4aebd;
+  --vp-c-default-3: #b9c2ce;
+  --vp-c-default-soft: #161b22;
+  --vp-c-note-1: #4f9cf9;
+  --vp-c-note-soft: rgba(79, 156, 249, .14);
+  --vp-c-tip-1: #00d9a6;
+  --vp-c-tip-soft: rgba(0, 217, 166, .14);
+  --vp-c-success-1: #00d9a6;
+  --vp-c-success-soft: rgba(0, 217, 166, .14);
+  --vp-c-important-1: #f06292;
+  --vp-c-important-soft: rgba(240, 98, 146, .14);
+  --vp-c-warning-1: #e6b432;
+  --vp-c-warning-soft: rgba(230, 180, 50, .14);
+  --vp-c-caution-1: #e6b432;
+  --vp-c-caution-soft: rgba(230, 180, 50, .14);
+  --vp-c-danger-1: #ff5c5c;
+  --vp-c-danger-soft: rgba(255, 92, 92, .14);
+}
+
+/*rtl:begin:ignore*/
+pre,
+code,
+.katex {
+  direction: ltr;
+}
+
+pre {
+  text-align: left;
+}
+
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+/*rtl:end:ignore*/
+
+bdi {
+  unicode-bidi: isolate;
+}
+
+.html-lesson {
+  overflow-wrap: anywhere;
+}
+
+.html-lesson table {
+  display: block;
+  overflow-x: auto;
+}
+
+.html-lesson-missing {
+  padding: 1rem;
+  border: 1px solid var(--vp-c-danger-1);
+  border-radius: 0.5rem;
+}
+
+/* Collapsible desktop sidebar. In RTL the lesson sidebar sits on the right.
+   Written physical + dir-aware on purpose: postcss-rtlcss must not rewrite it. */
+/*rtl:begin:ignore*/
+.sidebar-toggle-in,
+.sidebar-toggle-edge {
+  display: none;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid var(--vp-c-divider);
+  background-color: transparent;
+  color: var(--vp-c-text-2);
+  font: inherit;
+  cursor: pointer;
+  transition: color 0.25s, border-color 0.25s, background-color 0.25s;
+}
+
+.sidebar-toggle-in svg,
+.sidebar-toggle-edge svg {
+  inline-size: 1rem;
+  block-size: 1rem;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform 0.25s ease;
+}
+
+.sidebar-toggle-in:hover,
+.sidebar-toggle-edge:hover {
+  color: var(--vp-c-brand-1);
+  border-color: var(--vp-c-brand-1);
+}
+
+.sidebar-toggle-in:focus-visible,
+.sidebar-toggle-edge:focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 2px;
+}
+
+.sidebar-toggle-in {
+  inline-size: 100%;
+  margin-block-end: 1rem;
+  padding: 0.45rem 0.75rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.sidebar-toggle-edge {
+  position: fixed;
+  top: 45vh;
+  z-index: 90;
+  inline-size: 1.75rem;
+  block-size: 3rem;
+  justify-content: center;
+  padding: 0;
+  border-radius: 0.5rem;
+  background-color: var(--vp-c-bg-alt);
+  box-shadow: var(--vp-shadow-1);
+}
+
+html[dir='rtl'] .sidebar-toggle-edge { right: 0; }
+html[dir='ltr'] .sidebar-toggle-edge { left: 0; }
+
+/* Point the arrow toward where the sidebar moves. */
+html[dir='ltr'] .sidebar-toggle-in svg,
+html[dir='rtl'] .sidebar-toggle-edge svg { transform: rotate(180deg); }
+
+@media (min-width: 960px) {
+  .sidebar-toggle-in { display: flex; }
+  html.sidebar-collapsed .sidebar-toggle-in { display: none; }
+  html.sidebar-collapsed .sidebar-toggle-edge { display: flex; }
+
+  html.sidebar-collapsed .VPSidebar {
+    visibility: hidden;
+    opacity: 0;
+    transform: translateX(100%);
+    pointer-events: none;
+  }
+
+  html[dir='ltr'].sidebar-collapsed .VPSidebar { transform: translateX(-100%); }
+
+  html.sidebar-collapsed .VPContent.has-sidebar {
+    padding-right: 0;
+    padding-left: 0;
+  }
+}
+/*rtl:end:ignore*/
+
+/* Theme control: same look as the portal, placed in the navbar. */
+.nav-toggles {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-inline-start: 1rem;
+}
+
+.theme-toggle {
+  display: grid;
+  place-items: center;
+  inline-size: 40px;
+  block-size: 40px;
+  padding: 0;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 50%;
+  background: var(--vp-c-bg-elv);
+  color: var(--vp-c-text-1);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .15);
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  color: var(--vp-c-brand-1);
+  border-color: color-mix(in srgb, var(--vp-c-brand-1) 25%, transparent);
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 2px;
+}
+
+.theme-toggle svg {
+  inline-size: 20px;
+  block-size: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+html[data-theme="light"] .icon-moon,
+html[data-theme="dark"] .icon-sun { display: none; }
+
+@media (max-width: 767px) {
+  .nav-toggles { margin-inline-start: 0.5rem; }
+}
+
+/* English unit lessons render LTR inside the otherwise RTL site. Keep this
+   out of postcss-rtlcss: otherwise it mirrors the rule back to RTL. */
+/*rtl:begin:ignore*/
+.en-lesson .vp-doc {
+  direction: ltr;
+  text-align: left;
+}
+/*rtl:end:ignore*/
+
+/* Lessons use almost the full content area. The default theme always renders
+   an empty aside, and its 688px column cap arrives with a scoped attribute
+   selector, hence the repeated class on the has-aside rule. */
+.VPDoc .content-container {
+  max-width: 72rem;
+}
+
+.VPDoc.has-aside .content-container.content-container.content-container {
+  max-width: 72rem;
+}
+
+.vp-doc h1 {
+  font-size: 1.5rem;
+  line-height: 1.4;
+}

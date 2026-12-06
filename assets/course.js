@@ -4,6 +4,7 @@ const I18N = {
     portal: 'دوره‌ها',
     home: 'خانه',
     lessonsTitle: 'جلسه‌ها',
+    extraTitle: 'بخش تکمیلی',
     lessonsEmpty: 'هنوز جلسه‌ای منتشر نشده است.',
     lessonsCount: '{n} جلسه',
     sessionLabel: 'جلسه {n}',
@@ -17,6 +18,7 @@ const I18N = {
     portal: 'Courses',
     home: 'Home',
     lessonsTitle: 'Lessons',
+    extraTitle: 'Supplementary',
     lessonsEmpty: 'No lessons published yet.',
     lessonsCount: '{n} lessons',
     sessionLabel: 'Lesson {n}',
@@ -74,20 +76,8 @@ function syncUrl() {
   history.replaceState(null, '', url);
 }
 
-function renderCourse() {
-  const data = state.course;
-  const title = courseText('title');
-
-  $('#course-title').textContent = title;
-  $('#crumb-title').textContent = title;
-  $('#course-summary').textContent = courseText('summary');
-
-  const lessons = Array.isArray(data.lessons) ? data.lessons : [];
-  $('#course-meta').textContent = t('lessonsCount', { n: num(lessons.length, state.lang) });
-  $('#lessons-empty').hidden = lessons.length > 0;
-
-  const list = $('#lessons');
-  list.innerHTML = '';
+function renderCards(list, lessons, numbered) {
+  list.replaceChildren();
   let index = 0;
   for (const lesson of lessons) {
     index += 1;
@@ -102,14 +92,16 @@ function renderCourse() {
     const head = document.createElement('div');
     head.className = 'head';
 
-    const numBadge = document.createElement('div');
-    numBadge.className = 'num';
-    numBadge.setAttribute('role', 'img');
-    numBadge.setAttribute('aria-label', t('sessionLabel', { n: num(index, state.lang) }));
-    const digit = document.createElement('b');
-    digit.textContent = num(index, state.lang);
-    numBadge.appendChild(digit);
-    head.appendChild(numBadge);
+    if (numbered) {
+      const numBadge = document.createElement('div');
+      numBadge.className = 'num';
+      numBadge.setAttribute('role', 'img');
+      numBadge.setAttribute('aria-label', t('sessionLabel', { n: num(index, state.lang) }));
+      const digit = document.createElement('b');
+      digit.textContent = num(index, state.lang);
+      numBadge.appendChild(digit);
+      head.appendChild(numBadge);
+    }
 
     const heading = document.createElement('h3');
     heading.className = 'title';
@@ -133,6 +125,28 @@ function renderCourse() {
     card.appendChild(sheet);
     list.appendChild(card);
   }
+}
+
+function renderCourse() {
+  const data = state.course;
+  const title = courseText('title');
+
+  $('#course-title').textContent = title;
+  $('#crumb-title').textContent = title;
+  $('#course-summary').textContent = courseText('summary');
+
+  const lessons = Array.isArray(data.lessons) ? data.lessons : [];
+  const main = lessons.filter((lesson) => lesson.group !== 'extra');
+  const extra = lessons.filter((lesson) => lesson.group === 'extra');
+
+  $('#course-meta').textContent = t('lessonsCount', { n: num(lessons.length, state.lang) });
+  $('#lessons-empty').hidden = lessons.length > 0;
+
+  renderCards($('#lessons'), main, true);
+
+  $('#lessons-extra-title').hidden = extra.length === 0;
+  $('#lessons-extra').hidden = extra.length === 0;
+  renderCards($('#lessons-extra'), extra, false);
 }
 
 function applyLang(lang) {

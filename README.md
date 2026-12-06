@@ -1,15 +1,23 @@
 # english-for-bme — زبان تخصصی مهندسی پزشکی
 
-صفحهٔ فرود پروتوتایپ دوره (کارت‌های flat-paper) با مرکز `shahed`. هنوز Build ندارد و جلسه‌ای در `course.json` ثبت نشده است، بنابراین حالت خالی نمایش داده می‌شود.
+دورهٔ VitePress با ۱۲ جلسه: ده واحد خواندن و واژگان تخصصی مهندسی پزشکی، یک واحد نگارش آکادمیک، و یک جلسهٔ HTML فلش‌کارت. دادهٔ فلش‌کارت‌ها پیش از Build از جدول «New Vocabulary» همان ده واحد ساخته می‌شود.
 
 ## اجرا
 
-از ریشهٔ Workspace:
+از داخل همین مخزن:
 
 ```bash
-python3 workspace-tools/serve.py
+npm install
+npm run build      # vocab + check:html + vitepress build
+npm run preview    # http://127.0.0.1:4173/courses/english-for-bme/
 ```
 
-سپس `http://127.0.0.1:8000/courses/english-for-bme/`.
+برای توسعه:
 
-`index.html` را با `file://` باز نکنید؛ `course.json` با `fetch` خوانده می‌شود و به سرور نیاز دارد.
+```bash
+npm run dev
+```
+
+`npm run vocab` فقط دادهٔ فلش‌کارت (`src/lessons/12-vocabulary-flashcards.data.json`) را از جلسه‌های ۰۱ تا ۱۰ بازتولید می‌کند و به‌صورت خودکار قبل از `dev` و `build` اجرا می‌شود.
+
+صفحهٔ فرود موقت (`index.html` + `assets/`) هنوز در ریشهٔ مخزن است و با `python3 workspace-tools/serve.py` از ریشهٔ Workspace سرو می‌شود؛ جایگزین خروجی Build نیست.
